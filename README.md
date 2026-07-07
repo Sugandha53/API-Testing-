@@ -59,4 +59,7 @@ Each request includes automated assertions (status code, response schema, and fi
 
 ## Results
 
-All 10 test cases passed with no discrepancies between expected and actual results. See [`Test-Cases-and-Results.md`](./test-documentation/Test-Cases-and-Results.md) for the full expected-vs-actual log.
+- Executed 10 API requests covering CRUD operations and error handling scenarios.
+- Total automated tests executed: **24**
+- **22 tests passed** and **2 tests failed** during the collection run.
+- Test execution results and screenshots are included in this repository.
